@@ -1,1 +1,1 @@
-d
+### Spurningar og svor
