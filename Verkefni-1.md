@@ -1,4 +1,4 @@
-### Spurningar og Svör
+## Spurningar og Svör
 
 * Hvað er leikjavél?
   * ???
