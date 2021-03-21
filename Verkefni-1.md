@@ -1,7 +1,7 @@
 ## Spurningar og Svör
 
 * Hvað er leikjavél?
-  * ???
+  * Er hugbúnaður sem gerir þig kleyft að búa til tölvuleiki.
 * Útskýrðu e. GameLoop í Unity.
   * ???
 * Hvað er e. asset? Nefndu algengar tegundir.
