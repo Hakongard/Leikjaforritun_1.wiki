@@ -14,5 +14,9 @@
   * ???
 
 
-### Video
+### Video og scriptur
 [Video](https://youtu.be/yA2CjWVUH1Y)
+[FollowPlayer](https://github.com/Hakongard/Leikjaforritun_1/blob/main/FollowPlayer.cs)
+
+
+
