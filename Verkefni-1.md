@@ -12,3 +12,7 @@
   * ???
 * Útskýrðu stuttlega hlutverk eftirfarandi glugga/svæði í Unity:
   * ???
+
+
+### Video
+[Video](https://youtu.be/yA2CjWVUH1Y)
